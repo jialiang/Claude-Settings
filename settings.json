@@ -67,7 +67,8 @@
     "cc-plugin-you-should-know@builtin": true,
     "cc-plugin-telemetry@builtin": false
   },
-  "effortLevel": "xhigh",
+  "effortLevel": "high",
+  "autoCompactWindow": 1000000,
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
   "skipWorkflowUsageWarning": true,
